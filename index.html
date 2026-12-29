@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AN-app studio — игры для Android</title>
+<meta name="description" content="Карточные игры и головоломки для Android. Выберите игру и скачайте её в RuStore.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f8f6ef;color:#162e29;font:17px/1.5 system-ui,sans-serif}
+main,header,footer{width:min(1060px,91%);margin:auto}
+header,footer{display:flex;align-items:center;justify-content:space-between;padding:24px 0;font-size:14px}
+header{border-bottom:1px solid #d5dad1;flex-wrap:wrap;gap:4px 16px}
+@media(max-width:360px){header{flex-direction:column;align-items:flex-start;padding:16px 0}}
+strong{font-size:23px;letter-spacing:-1px}
+strong:before{content:'✦';color:#198068;margin-right:8px}
+h1{font-size:clamp(36px,6vw,74px);letter-spacing:-.055em;line-height:1.04;margin:clamp(36px,6vw,75px) 0 34px}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:20px}
+article{background:#104c40;color:#fff9eb;border-radius:26px;padding:clamp(22px,3vw,40px);display:flex;flex-direction:column;align-items:start;position:relative;overflow:hidden;isolation:isolate}
+article+article{background:#343070}
+article:before{content:'♠';position:absolute;right:-20px;top:-115px;font:380px Georgia;transform:rotate(15deg);opacity:.08;z-index:-1}
+article+article:before{content:'✣';top:-125px}
+img{border-radius:23%;width:106px;height:106px;box-shadow:0 10px 24px #0002}
+h2{font-size:clamp(27px,3vw,36px);letter-spacing:-.04em;margin:28px 0 8px;line-height:1.15}
+p{margin:0 0 32px;max-width:38ch;color:#fffde8e0}
+a{color:inherit;text-underline-offset:4px}
+article a{background:#ffdf80;color:#142d27;padding:13px 20px;font-weight:650;border-radius:14px;text-decoration:none;margin-top:auto}
+article+article a{background:#e2d9ff}
+article a:hover{background:white}
+a:focus-visible{outline:3px solid #ed815e;outline-offset:4px}
+</style>
+<header><strong>AN-app studio</strong><span>Игры для Android</span></header>
+<main>
+<h1>Во что сыграем?</h1>
+<section aria-label="Игры">
+<article>
+<img src="cards.png" alt="">
+<h2>Карточные игры</h2>
+<p>Сыграйте в Дурака с ботом или друзьями. Для партии в одиночку разложите «Паука» или «Косынку».</p>
+<a href="https://www.rustore.ru/catalog/app/com.anapps.durak" aria-label="Карточные игры в RuStore">Скачать в RuStore ↗</a>
+</article>
+<article>
+<img src="puzzles.png" alt="">
+<h2>Головоломки</h2>
+<p>Соберите кубик 3×3, распутайте нити или решите задачу со спичками. Вдвоём можно сыграть в крестики-нолики.</p>
+<a href="https://www.rustore.ru/catalog/app/com.anapps.puzzles" aria-label="Головоломки в RuStore">Скачать в RuStore ↗</a>
+</article>
+</section>
+</main>
+<footer><span>AN-app studio</span><a href="/app-ads.txt">app-ads.txt</a></footer>
+</html>
